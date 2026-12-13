@@ -270,7 +270,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 }
 @media screen and (max-width:350px){.sheet>.rail:nth-child(4){display:none}}
 
-.art.portrait img{width:100%;right:0;top:0;transform:translateY(-27%);clip-path:polygon(38.504% 79.102%,32.143% 74.463%,24.554% 68.115%,19.643% 62.500%,15.960% 62.695%,10.491% 61.670%,7.924% 60.742%,7.254% 59.863%,6.920% 57.129%,5.915% 56.152%,3.125% 55.127%,1.786% 54.053%,2.455% 53.613%,3.906% 53.223%,2.902% 51.953%,2.902% 50.781%,3.795% 50.098%,5.246% 50.195%,6.138% 50.928%,7.478% 52.686%,11.607% 53.564%,16.853% 54.297%,18.304% 54.053%,19.420% 51.221%,20.647% 50.439%,21.987% 50.391%,22.879% 50.781%,22.879% 53.857%,22.545% 59.277%,23.438% 61.133%,25.670% 63.037%,28.795% 65.771%,30.246% 67.139%,36.272% 69.580%,38.281% 69.629%,38.728% 68.408%,43.862% 65.576%,45.647% 63.916%,44.531% 62.500%,43.973% 61.328%,45.201% 58.740%,45.982% 56.885%,49.777% 54.150%,52.790% 52.734%,49.665% 52.344%,47.991% 51.611%,47.098% 50.195%,46.652% 49.268%,45.312% 48.486%,45.982% 47.852%,44.643% 47.217%,45.759% 46.094%,47.879% 44.922%,43.862% 45.068%,42.188% 44.482%,40.960% 42.041%,42.188% 41.309%,45.759% 40.771%,45.312% 39.502%,41.629% 37.842%,41.406% 35.938%,42.634% 34.229%,46.205% 32.080%,50.558% 30.615%,55.469% 29.590%,63.839% 29.150%,68.973% 29.639%,73.884% 30.908%,78.348% 31.543%,82.366% 32.666%,86.607% 35.059%,89.174% 38.477%,89.955% 40.283%,89.062% 41.846%,90.625% 42.725%,89.062% 44.922%,90.625% 46.582%,92.522% 47.559%,93.080% 48.535%,95.982% 48.975%,100.000% 50.781%,100.000% 78.125%,69.196% 78.125%,61.161% 71.680%,59.598% 67.285%,55.804% 70.117%,53.906% 73.145%,47.991% 76.758%)} .art.portrait:before{inset:0}.sheet .art.portrait{border-radius:50%;aspect-ratio:1;height:auto;max-height:none;background:#ff632e} #p2>.thumbnail{max-width:100%}
+.art.portrait img{width:100%;right:0;top:0;transform:translateY(-28.1%)}
+.sheet .art.portrait{aspect-ratio:1;height:auto;max-height:none;
+ --frame:radial-gradient(circle closest-side at 53% 54%,black 94.45%,transparent 94.57%),linear-gradient(black,black) 80% 0 / 75% 45% no-repeat,radial-gradient(ellipse 44% 37% at 45.2% 60%,black 99%,transparent 100%);
+ -webkit-mask:var(--frame);mask:var(--frame)}
+.art.portrait:before{inset:10.5% 3.5% 2.5% 9.5%}
+#p2>.thumbnail{max-width:100%}
+
 @media screen and (max-width:810px){
  .sheet .art.portrait{height:min(31vw,195px)}
  .robot-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:4%;align-items:center;margin:16px 0}
@@ -297,7 +303,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="block rail" style="--x:590px;--y:26px;--w:129px;--h:1px;--size:10.5px;--lead:20px;--font:Bold;--ink:#555146"><span class="line">CURRICULUM VITAE</span></div>
 <div class="block folio" style="--x:733px;--y:23px;--w:30px;--h:1px;--size:17px;--lead:23px;--font:Title;--ink:#b33413"><span class="line">01</span></div>
 <div aria-hidden="true" class="block rule " style="--x:38px;--y:56px;--w:718px;--h:2px;--ink:#191814"></div>
-<div class="block art portrait" style="--x:520px;--y:88px;--w:222px;--h:222px;"><img src="assets/portrait.webp" alt="Madhav Trivedi"></div>
+<div class="block art portrait" style="--x:502px;--y:70px;--w:248px;--h:248px;"><img src="assets/portrait.webp?v=2" alt="Madhav Trivedi"></div>
 <h1 class="block name" style="--x:34px;--y:70px;--w:455px;--h:1px;--size:83px;--lead:76px;--font:Title;--ink:#191814"><span class="line">Madhav</span> <span class="line">Trivedi</span></h1>
 <p class="block role" style="--x:38px;--y:230px;--w:460px;--h:1px;--size:23px;--lead:28px;--font:Title;--ink:#b33413;"><span class="line">Software Developer &amp; Artist</span></p>
 <p class="block intro" style="--x:38px;--y:264px;--w:455px;--h:1px;--size:14px;--lead:18px;--font:Body;--ink:#191814;"><span class="line">I develop mobile apps and desktop tools in Dart, Rust and Python. I</span> <span class="line">also design games and draw on my background in film and</span> <span class="line">animation to create 3D environments.</span></p>
