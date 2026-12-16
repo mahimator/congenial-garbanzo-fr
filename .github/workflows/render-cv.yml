@@ -19,6 +19,7 @@ jobs:
       - name: Check out CV source
         uses: actions/checkout@v4
         with:
+          ref: main
           sparse-checkout: docs
           sparse-checkout-cone-mode: true
       - name: Set up Node
