@@ -4,9 +4,9 @@ Open [docs/index.html](docs/index.html) locally or [download the PDF](docs/Madha
 
 ## Publish with GitHub Pages
 
-Open [Pages settings](https://github.com/mahimator/congenial-garbanzo-fr/settings/pages). Under Build and deployment choose **Deploy from a branch**, select **main** and **/docs**, then save.
+Open [Pages settings](https://github.com/theerthkr/congenial-garbanzo/settings/pages). Under Build and deployment choose **Deploy from a branch**, select **main** and **/docs**, then save.
 
-After deployment, visit [the CV](https://mahimator.github.io/congenial-garbanzo-fr/). Changes pushed to `main` under `docs/` publish automatically.
+After deployment, visit [the CV](https://theerthkr.github.io/congenial-garbanzo/). Changes pushed to `main` under `docs/` publish automatically.
 
 [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
