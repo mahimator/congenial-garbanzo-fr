@@ -20,7 +20,7 @@ a:focus-visible{outline:2px solid;outline-offset:3px}
  .wave{display:inline-block;width:34px;margin-right:8px;vertical-align:middle}
  .rule{margin:12px 0}
  .name{font-size:clamp(44px,12vw,78px);line-height:.94;letter-spacing:-.04em}
- .art.portrait{float:right;position:relative;width:31vw;height:33vw;max-width:195px;max-height:210px}
+ .art.portrait{float:right;position:relative;inset:auto;width:31vw;height:33vw;max-width:195px;max-height:210px}
  .role{font-size:clamp(16px,4vw,23px);margin:9px 0 15px}
  .intro{clear:both;margin:12px 0}
  .contact{display:inline-block;margin:3px 16px 3px 0;font-size:14px}
@@ -35,6 +35,7 @@ a:focus-visible{outline:2px solid;outline-offset:3px}
  .footrule{margin-top:30px}
  .tool{margin-bottom:7px}
 }
+@media print, screen and (min-width:811px){.film-still{height:var(--h)}}
 @page{size:A4;margin:0}
 @media print{
  body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
@@ -293,7 +294,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .cv-actions a{display:inline-block;padding:10px 14px;color:#fffaf0;background:#922b10}
 @media(max-width:810px){.cv-actions{margin:8px 12px}}
 @media print{.cv-actions{display:none}}
-</style></head><body><nav class="cv-actions" aria-label="CV download"><a href="Madhav-Trivedi.pdf" download>Download CV ↓</a></nav><main>
+</style></head><body><nav class="cv-actions" aria-label="CV download"><a href="Madhav-Trivedi.pdf?v=8" download>Download CV ↓</a></nav><main>
 <div class="sheet" id="p1">
 <div aria-hidden="true" class="block wave" style="--x:38px;--y:25px;--w:40px;--h:1px;"><svg viewbox="0 0 40 22" stroke="#b33413" stroke-width="2"><path d="M1 9v4"></path><path d="M5 7v8"></path><path d="M9 3v16"></path><path d="M13 6v10"></path><path d="M17 1v20"></path><path d="M21 4v14"></path><path d="M25 8v6"></path><path d="M29 5v12"></path><path d="M33 7v8"></path><path d="M37 9v4"></path></svg></div>
 <div class="block rail" style="--x:84px;--y:25px;--w:170px;--h:1px;--size:16px;--lead:22px;--font:Title;--ink:#191814"><span class="line">MAHIMATOR</span></div>
@@ -315,7 +316,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div aria-hidden="true" class="block rule " style="--x:38px;--y:427px;--w:344px;--h:1.5px;--ink:#191814;"></div>
 <h3 class="block entry" style="--x:38px;--y:445px;--w:344px;--h:1px;--size:18px;--lead:22px;--font:Title;--ink:#191814;"><span class="line">Technology Trainee</span></h3>
 <p class="block meta" style="--x:38px;--y:470px;--w:344px;--h:1px;--size:12.5px;--lead:16px;--font:Bold;--ink:#b33413;"><span class="line">Grant Thornton · Kampala, Uganda · Present</span></p>
-<p class="block para" style="--x:38px;--y:492px;--w:344px;--h:1px;--size:14px;--lead:18px;--font:Body;--ink:#191814;"><span class="line">As part of the Innovations team, I look for ways to</span> <span class="line">use software to reduce manual work in Business</span> <span class="line">Development.</span></p>
+<p class="block para" style="--x:38px;--y:492px;--w:344px;--h:1px;--size:14px;--lead:18px;--font:Body;--ink:#191814;"><span class="line">As part of the Innovations team, I look for ways to</span> <span class="line">use software to reduce manual work in Business</span> <span class="line">Development and Technology.</span></p>
 <div aria-hidden="true" class="block rule " style="--x:38px;--y:562px;--w:344px;--h:1px;--ink:#cbc3b6;"></div>
 <h3 class="block entry" style="--x:38px;--y:575px;--w:344px;--h:1px;--size:18px;--lead:22px;--font:Title;--ink:#191814;"><span class="line">Software Testing Intern</span></h3>
 <p class="block meta" style="--x:38px;--y:600px;--w:344px;--h:1px;--size:12.5px;--lead:16px;--font:Bold;--ink:#b33413;"><span class="line">QA Tricks · Ahmedabad, India · Jun–Jul 2024</span></p>
@@ -505,8 +506,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <span class="line">visual work and independent music videos.</span>
 </p>
 
-<p class="block meta" style="--x:38px;--y:495px;--w:718px;--h:1px;--size:12px;--lead:17px;--font:Bold;--ink:#b33413"><span class="line">02 / WRITING · POETRY, SCREENWRITING &amp; CREATIVE NONFICTION</span></p>
-<div class="block" role="img" aria-label="Still from Train, a film by Mahimator" style="--x:38px;--y:523px;--w:718px;--h:88px;overflow:hidden">
+<p class="block meta" style="--x:38px;--y:495px;--w:718px;--h:1px;--size:12px;--lead:17px;--font:Bold;--ink:#b33413"><span class="line">02 / WRITING · POETRY, SCREENWRITING &amp; FICTION</span></p>
+<div class="block film-still" role="img" aria-label="Still from Train, a film by Mahimator" style="--x:38px;--y:523px;--w:718px;--h:150px;overflow:hidden">
 <img src="./media/projects/films/film2-cropped.png" alt="Still from Train, a film by Mahimator" style="display:block;width:100%;height:100%;object-fit:contain;object-position:center">
 </div>
 <div aria-hidden="true" class="block rule" style="--x:38px;--y:684px;--w:344px;--h:1.5px;--ink:#cbc3b6"></div>
@@ -526,9 +527,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <span class="line">Includes the short-film concept Rainproof.</span>
 </p>
 
-<p class="block meta" style="--x:38px;--y:858px;--w:718px;--h:1px;--size:12px;--lead:17px;--font:Bold;--ink:#b33413"><span class="line">03 / FILM FESTIVAL · INDIAN FILM PROJECT INTERNATIONAL FILM FESTIVAL</span></p>
-<h3 class="block entry" style="--x:38px;--y:887px;--w:718px;--h:1px;--size:23px;--lead:29px;--font:Title;--ink:#191814"><span class="line">Two festival years. Two films. Two distinct categories.</span></h3>
-<p class="block para" style="--x:38px;--y:926px;--w:718px;--h:1px;--size:13px;--lead:18px;--font:Body;--ink:#191814">
+<div aria-hidden="true" class="block rule" style="--x:38px;--y:826px;--w:718px;--h:1.5px;--ink:#cbc3b6"></div>
+<h3 class="block entry" style="--x:38px;--y:842px;--w:718px;--h:1px;--size:20px;--lead:25px;--font:Title;--ink:#191814"><span class="line">Books:</span></h3>
+<p class="block para" style="--x:38px;--y:875px;--w:718px;--h:1px;--size:14px;--lead:20px;--font:Body;--ink:#191814">
+<span class="line">Wrote After Light Saga, a book tracing the slow, inevitable erosion of humanity.</span>
+<span class="line">The ending is known long before it arrives.</span>
+</p>
+
+<p class="block meta" style="--x:38px;--y:932px;--w:718px;--h:1px;--size:12px;--lead:17px;--font:Bold;--ink:#b33413"><span class="line">03 / FILM FESTIVAL · INDIAN FILM PROJECT INTERNATIONAL FILM FESTIVAL</span></p>
+<h3 class="block entry" style="--x:38px;--y:961px;--w:718px;--h:1px;--size:23px;--lead:29px;--font:Title;--ink:#191814"><span class="line">Two festival years. Two films. Two distinct categories.</span></h3>
+<p class="block para" style="--x:38px;--y:1000px;--w:718px;--h:1px;--size:13px;--lead:18px;--font:Body;--ink:#191814">
 <span class="line">Across two annual editions, I shot two films in different categories. One was made within a 43-hour</span>
 <span class="line">production window and received Best Screenplay, Best Cinematography and Best Soundtrack.</span>
 </p>
